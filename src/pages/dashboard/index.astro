@@ -1,0 +1,31 @@
+---
+import DashboardLayout from "../../layouts/DashboardLayout.astro";
+import ResumeOverview from "../../components/resume/ResumeOverview.jsx";
+---
+
+<DashboardLayout title="Dashboard Overview">
+  <div class="space-y-8">
+    <div>
+      <h1 class="text-3xl font-black text-gray-900 dark:text-white">Welcome Back 👋</h1>
+      <p class="text-gray-500 dark:text-gray-400 mt-1">
+        Here's a summary of your resume analysis activity.
+      </p>
+    </div>
+
+    <ResumeOverview client:load />
+
+    <!-- Quick Start CTA if user is new -->
+    <div class="rounded-2xl bg-linear-to-br from-primary-600 to-indigo-700 p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="text-2xl font-black text-white mb-2">Ready to improve your resume?</h2>
+        <p class="text-primary-100">Paste your resume and any job description — get an AI score in seconds.</p>
+      </div>
+      <a
+        href="/dashboard/checker"
+        class="shrink-0 px-7 py-3.5 rounded-2xl bg-white text-primary-700 font-bold text-base hover:bg-primary-50 transition-all shadow-xl hover:-translate-y-0.5 whitespace-nowrap"
+      >
+        Analyze My Resume →
+      </a>
+    </div>
+  </div>
+</DashboardLayout>

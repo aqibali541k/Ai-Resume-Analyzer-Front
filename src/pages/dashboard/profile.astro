@@ -1,0 +1,17 @@
+---
+import DashboardLayout from "../../layouts/DashboardLayout.astro";
+import UserProfile from "../../components/dashboard/UserProfile.jsx";
+---
+
+<DashboardLayout title="My Profile">
+  <div class="space-y-8">
+    <div>
+      <h1 class="text-3xl font-black text-gray-900 dark:text-white">My Profile</h1>
+      <p class="text-gray-500 dark:text-gray-400 mt-1">
+        View your account details and security information.
+      </p>
+    </div>
+
+    <UserProfile client:load />
+  </div>
+</DashboardLayout>

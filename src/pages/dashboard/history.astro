@@ -1,0 +1,25 @@
+---
+import DashboardLayout from "../../layouts/DashboardLayout.astro";
+import HistoryTable from "../../components/resume/HistoryTable.jsx";
+---
+
+<DashboardLayout title="Analysis History">
+  <div class="space-y-8">
+    <div class="flex items-start justify-between">
+      <div>
+        <h1 class="text-3xl font-black text-gray-900 dark:text-white">Analysis History</h1>
+        <p class="text-gray-500 dark:text-gray-400 mt-1">
+          All your past resume analyses in one place.
+        </p>
+      </div>
+      <a
+        href="/dashboard/checker"
+        class="px-5 py-2.5 rounded-xl bg-primary-600 text-white font-semibold text-sm hover:bg-primary-700 transition-all shadow-md shadow-primary-500/20"
+      >
+        + New Analysis
+      </a>
+    </div>
+
+    <HistoryTable client:load />
+  </div>
+</DashboardLayout>

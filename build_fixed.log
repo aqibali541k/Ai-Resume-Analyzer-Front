@@ -1,0 +1,57 @@
+
+> client@0.0.1 build
+> astro build
+
+[2m14:16:56[22m [34m[types][39m Generated [2m99ms[22m
+[2m14:16:56[22m [34m[build][39m output: [34m"static"[39m
+[2m14:16:56[22m [34m[build][39m mode: [34m"static"[39m
+[2m14:16:56[22m [34m[build][39m directory: [34mD:\Web Development Projects\Projects\AI Resume Checker\client\dist\[39m
+[2m14:16:56[22m [34m[build][39m Collecting build info...
+[2m14:16:56[22m [34m[build][39m [32m✓ Completed in 203ms.[39m
+[2m14:16:56[22m [34m[build][39m Building static entrypoints...
+[2m14:16:56[22m [34m[vite][39m [32m✓ built in 766ms[39m
+[2m14:17:11[22m [34m[vite][39m [32m✓ built in 14.22s[39m
+[2m14:17:11[22m [34m[build][39m Rearranging server assets...
+
+[42m[30m generating static routes [39m[49m
+[2m14:17:12[22m   [34m├─[39m [2m/dashboard/checker/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/dashboard/checker.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+ [2m(+195ms)[22m 
+[2m14:17:12[22m   [34m├─[39m [2m/dashboard/history/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/dashboard/history.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+ [2m(+12ms)[22m 
+[2m14:17:12[22m   [34m├─[39m [2m/dashboard/profile/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/dashboard/profile.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+ [2m(+10ms)[22m 
+[2m14:17:12[22m   [34m├─[39m [2m/dashboard/settings/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/dashboard/settings.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+ [2m(+7ms)[22m 
+[2m14:17:12[22m   [34m├─[39m [2m/dashboard/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/dashboard/index.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+ [2m(+44ms)[22m 
+[2m14:17:12[22m   [34m├─[39m [2m/login/index.html[22m[33m[1m14:17:12[22m [WARN][39m `Astro.request.headers` was used when rendering the route `src/pages/login.astro'`. `Astro.request.headers` is not available on prerendered pages. If you need access to request headers, make sure that the page is server-rendered using `export const prerender = false;` or by setting `output` to `"server"` in your Astro config to make all your pages server-rendered by default.
+Error: useAuth must be used within an AuthProvider
+    at useAuth (file:///D:/Web%20Development%20Projects/Projects/AI%20Resume%20Checker/client/dist/.prerender/chunks/Card_Cbg-TkQk.mjs:53:22)
+    at LoginForm (file:///D:/Web%20Development%20Projects/Projects/AI%20Resume%20Checker/client/dist/.prerender/chunks/login_iFUT-jvS.mjs:10:20)
+    at renderWithHooks (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:4647:18)
+    at renderElement (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:4785:14)
+    at retryNode (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:5503:16)
+    at performWork (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:6344:13)
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)
+    at D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:7021:27
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+[31m[1m14:17:12[22m [ERROR][39m Error: useAuth must be used within an AuthProvider
+    at useAuth (file:///D:/Web%20Development%20Projects/Projects/AI%20Resume%20Checker/client/dist/.prerender/chunks/Card_Cbg-TkQk.mjs:53:22)
+    at LoginForm (file:///D:/Web%20Development%20Projects/Projects/AI%20Resume%20Checker/client/dist/.prerender/chunks/login_iFUT-jvS.mjs:10:20)
+    at renderWithHooks (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:4647:18)
+    at renderElement (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:4785:14)
+    at retryNode (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:5503:16)
+    at performWork (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:6344:13)
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)
+    at D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:7021:27
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+[31m[1m14:17:12[22m [ERROR] [build][39m Caught error rendering /login: Error: useAuth must be used within an AuthProvider
+useAuth must be used within an AuthProvider
+  [1mStack trace:[22m
+[2m    at useAuth (file:///D:/Web%20Development%20Projects/Projects/AI%20Resume%20Checker/client/dist/.prerender/chunks/Card_Cbg-TkQk.mjs:53:22)
+    at renderWithHooks (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:4647:18)
+    at retryNode (D:\Web Development Projects\Projects\AI Resume Checker\client\node_modules\react-dom\cjs\react-dom-server.node.production.js:5503:16)
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_hooks:91:14)
+    at node:internal/process/task_queues:149:7[22m
